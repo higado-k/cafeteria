@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-label="Taza de café humeante junto a un pan dulce">
+  <rect width="560" height="420" rx="18" fill="#F3E6D3"/>
+  <circle cx="460" cy="80" r="120" fill="#EBD5B8"/>
+  <rect x="0" y="320" width="560" height="100" fill="#D9B98F"/>
+  <ellipse cx="230" cy="318" rx="140" ry="22" fill="#C9A274"/>
+  <path d="M130 170h200v90a90 70 0 0 1-200 0z" fill="#FFF8EE" stroke="#6B3E26" stroke-width="6"/>
+  <ellipse cx="230" cy="172" rx="100" ry="16" fill="#6B3E26"/>
+  <path d="M330 195h22a35 35 0 0 1 0 70h-26" fill="none" stroke="#6B3E26" stroke-width="10"/>
+  <path d="M190 140c-12-18 12-28 0-48M230 135c-12-18 12-28 0-48M270 140c-12-18 12-28 0-48" fill="none" stroke="#D9822B" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="430" cy="300" rx="80" ry="34" fill="#E0A458"/>
+  <path d="M355 295q75-75 150 0" fill="#F6E7D0" stroke="#C47F3A" stroke-width="4"/>
+  <path d="M380 282l20-28M410 272l10-34M440 272l-10-34M470 282l-20-28" stroke="#C47F3A" stroke-width="4" stroke-linecap="round"/>
+</svg>

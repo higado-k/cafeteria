@@ -1,0 +1,123 @@
+/* =========================================================
+   Café La Esquina · Hoja de estilos
+   Enfoque MOBILE FIRST: primero el celular, luego pantallas grandes.
+   ========================================================= */
+
+/* 1. Variables: los colores de la marca en un solo lugar */
+:root {
+  --cafe: #6B3E26;
+  --cafe-oscuro: #3E2317;
+  --crema: #FFF8EE;
+  --crema-2: #F3E6D3;
+  --acento: #D9822B;
+  --wa: #1FAF54;
+  --texto: #3B2A20;
+  --radio: 14px;
+  --sombra: 0 6px 20px rgba(62, 35, 23, 0.12);
+}
+
+/* 2. Reset básico */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--texto);
+  background: var(--crema);
+}
+
+/* Imágenes fluidas: nunca se salen de su contenedor */
+img { max-width: 100%; height: auto; display: block; }
+
+h1, h2, h3 { color: var(--cafe-oscuro); line-height: 1.2; margin: 0 0 .5em; }
+h1 { font-size: clamp(2rem, 6vw, 3.25rem); }
+h2 { font-size: clamp(1.6rem, 4vw, 2.25rem); }
+a { color: var(--cafe); }
+
+.contenedor { width: min(1100px, 92%); margin-inline: auto; }
+
+/* 3. Header */
+.header {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--crema);
+  border-bottom: 1px solid var(--crema-2);
+}
+.header__barra {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: .5rem; padding: .75rem 0;
+}
+.logo {
+  display: flex; align-items: center; gap: .6rem;
+  font-weight: 700; font-size: 1.15rem; text-decoration: none; color: var(--cafe-oscuro);
+}
+.nav { list-style: none; display: flex; gap: 1.25rem; margin: 0; padding: 0; }
+.nav a { text-decoration: none; font-weight: 600; }
+.nav a:hover { color: var(--acento); }
+
+/* 4. Hero */
+.hero { padding: 3rem 0; background: linear-gradient(180deg, var(--crema) 0%, var(--crema-2) 100%); }
+.hero__contenido { display: grid; gap: 2rem; align-items: center; }
+.etiqueta {
+  display: inline-block; margin: 0 0 1rem; padding: .3rem .8rem;
+  background: var(--cafe); color: var(--crema); border-radius: 999px;
+  font-size: .85rem; font-weight: 600;
+}
+.hero__imagen { border-radius: var(--radio); }
+
+/* 5. Botones */
+.btn {
+  display: block; padding: .9rem 1.6rem; margin-top: 1rem;
+  border-radius: 999px; font-weight: 700; text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.btn:hover { transform: translateY(-2px); box-shadow: var(--sombra); }
+.btn--wa { background: var(--wa); color: #fff; }
+
+/* 6. Secciones */
+.seccion { padding: 3.5rem 0; }
+.seccion--clara { background: #fff; }
+.seccion__intro { margin-top: -.25rem; color: #7a6656; font-size: .9rem; }
+
+/* 7. Menú con Grid: 1 columna en celular */
+.menu { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+.producto {
+  background: #fff; padding: 1.25rem; border-radius: var(--radio);
+  box-shadow: var(--sombra);
+}
+.producto h3 { margin-bottom: .25rem; }
+.producto p { margin: 0; }
+.precio { margin-top: .6rem !important; font-weight: 700; color: var(--acento); font-size: 1.15rem; }
+
+.nosotros p { max-width: 720px; }
+
+/* 8. Ubicación */
+.ubicacion { display: grid; gap: 2rem; }
+.ubicacion p { margin: .3rem 0; }
+.mapa { width: 100%; min-height: 300px; border: 0; border-radius: var(--radio); }
+
+/* 9. Footer */
+.footer { background: var(--cafe-oscuro); color: var(--crema-2); padding: 1.5rem 0; font-size: .9rem; text-align: center; }
+.footer p { margin: 0; }
+
+/* 10. Botón flotante de WhatsApp */
+.wa-flotante {
+  position: fixed; right: 1rem; bottom: 1rem; z-index: 20;
+  width: 56px; height: 56px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--wa); color: #fff; box-shadow: var(--sombra);
+}
+
+/* =========================================================
+   MEDIA QUERY: de tablet en adelante (768 px o más)
+   ========================================================= */
+@media (min-width: 768px) {
+  .hero { padding: 5rem 0; }
+  .hero__contenido { grid-template-columns: 1.1fr 1fr; }
+  .menu { grid-template-columns: repeat(3, 1fr); }
+  .ubicacion { grid-template-columns: 1fr 1.3fr; align-items: center; }
+  .wa-flotante { display: none; } /* en escritorio ya se ven los botones */
+  .btn { display: inline-block; }
+}

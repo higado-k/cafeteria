@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- PASO 6 · SEO básico: título y descripción que dicen QUÉ es y DÓNDE está -->
+  <title>Café La Esquina | Café de especialidad para llevar en [Colonia]</title>
+  <meta name="description" content="Café de especialidad, pan dulce y desayunos para llevar en [Colonia]. Haz tu pedido por WhatsApp y recógelo sin filas.">
+  <meta name="theme-color" content="#6B3E26">
+
+  <!-- Vista previa al compartir el enlace en redes y WhatsApp -->
+  <meta property="og:title" content="Café La Esquina">
+  <meta property="og:description" content="Café de especialidad para llevar. Pide por WhatsApp.">
+  <meta property="og:image" content="img/portada.svg">
+
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- PASO 1 · HTML semántico: header, nav, main, section, footer -->
+  <header class="header">
+    <div class="contenedor header__barra">
+      <a href="#inicio" class="logo">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>Café La Esquina</span>
+      </a>
+      <nav aria-label="Menú principal">
+        <ul class="nav">
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección de inicio (hero) -->
+    <section id="inicio" class="hero">
+      <div class="contenedor hero__contenido">
+        <div class="hero__texto">
+          <p class="etiqueta">Café de especialidad · Para llevar</p>
+          <h1>Tu café de todos los días, listo cuando llegas.</h1>
+          <p>Pide por WhatsApp desde tu casa u oficina y recógelo sin hacer fila.</p>
+          <!-- PASO 3 · La acción que mide el éxito del sitio -->
+          <a class="btn btn--wa"
+             href="https://wa.me/52XXXXXXXXXX?text=Hola,%20quiero%20hacer%20un%20pedido"
+             target="_blank" rel="noopener">
+            Pedir por WhatsApp
+          </a>
+        </div>
+        <img class="hero__imagen" src="img/portada.svg"
+             alt="Taza de café humeante junto a un pan dulce"
+             width="560" height="420">
+      </div>
+    </section>
+
+    <!-- Menú: en celular 1 columna, en tablet/escritorio 3 columnas (ver CSS) -->
+    <section id="menu" class="seccion">
+      <div class="contenedor">
+        <h2>Menú</h2>
+        <p class="seccion__intro">Precios de ejemplo para la demo.</p>
+        <div class="menu">
+          <article class="producto">
+            <h3>Americano</h3>
+            <p>Café de altura de Veracruz, tostado medio.</p>
+            <p class="precio">$40</p>
+          </article>
+          <article class="producto">
+            <h3>Capuchino</h3>
+            <p>Espresso doble con leche texturizada.</p>
+            <p class="precio">$55</p>
+          </article>
+          <article class="producto">
+            <h3>Latte de vainilla</h3>
+            <p>Espresso, leche y jarabe de vainilla natural.</p>
+            <p class="precio">$60</p>
+          </article>
+          <article class="producto">
+            <h3>Concha</h3>
+            <p>Pan dulce horneado cada mañana.</p>
+            <p class="precio">$20</p>
+          </article>
+          <article class="producto">
+            <h3>Chilaquiles</h3>
+            <p>Verdes o rojos, con pollo o huevo.</p>
+            <p class="precio">$85</p>
+          </article>
+          <article class="producto">
+            <h3>Paquete oficina</h3>
+            <p>5 cafés americanos y 5 piezas de pan.</p>
+            <p class="precio">$260</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros" class="seccion seccion--clara">
+      <div class="contenedor nosotros">
+        <h2>Nosotros</h2>
+        <p>Somos un café de barrio en [Colonia]. Desde [año] preparamos café de productores mexicanos para vecinos y oficinistas que quieren algo rico y rápido.</p>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="seccion">
+      <div class="contenedor ubicacion">
+        <div>
+          <h2>Ubicación y horario</h2>
+          <p><strong>Dirección:</strong> [Calle y número], [Colonia], [Ciudad]</p>
+          <p><strong>Lunes a viernes:</strong> 7:00 a 19:00 h</p>
+          <p><strong>Sábado:</strong> 8:00 a 14:00 h</p>
+          <a class="btn btn--wa"
+             href="https://wa.me/52XXXXXXXXXX?text=Hola,%20quiero%20hacer%20un%20pedido"
+             target="_blank" rel="noopener">
+            Pedir por WhatsApp
+          </a>
+        </div>
+        <!-- Mapa: Google Maps > Compartir > Insertar un mapa > copiar el src del iframe -->
+        <iframe class="mapa"
+                src="https://www.google.com/maps?q=Zocalo+Ciudad+de+Mexico&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa de ubicación de Café La Esquina">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor">
+      <p>© 2026 Café La Esquina · Sitio de demostración del Diplomado 2603 · UMAEE</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp, siempre visible en celular -->
+  <a class="wa-flotante"
+     href="https://wa.me/52XXXXXXXXXX?text=Hola,%20quiero%20hacer%20un%20pedido"
+     target="_blank" rel="noopener" aria-label="Pedir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+  </a>
+
+</body>
+</html>
